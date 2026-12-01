@@ -3,7 +3,7 @@
     "en"
   ],
   "brand": "Mashrou3 Tabkha",
-  "generated_at": "2026-11-18 12:26 UTC",
+  "generated_at": "2026-12-01 04:14 UTC",
   "branches_read": "1/1",
   "products": 54,
   "in_stock": 54,
@@ -19,6 +19,9 @@
   ],
   "warnings": [],
   "changes": {
-    "first_run": true
+    "added": [],
+    "removed": [],
+    "price_changed": [],
+    "renamed": []
   }
 }

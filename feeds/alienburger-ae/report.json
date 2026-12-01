@@ -3,7 +3,7 @@
     "en"
   ],
   "brand": "Alien Burger",
-  "generated_at": "2026-11-18 12:26 UTC",
+  "generated_at": "2026-12-01 04:14 UTC",
   "branches_read": "1/1",
   "products": 47,
   "in_stock": 47,
@@ -32,6 +32,9 @@
     "Duplicate dish skipped: 'Solo Tender Box' in New Drops (already listed under Scratsh & Win! With Every Order)"
   ],
   "changes": {
-    "first_run": true
+    "added": [],
+    "removed": [],
+    "price_changed": [],
+    "renamed": []
   }
 }
