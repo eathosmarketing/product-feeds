@@ -3,10 +3,10 @@
     "en"
   ],
   "brand": "Mashrou3 Tabkha",
-  "generated_at": "2026-12-01 04:14 UTC",
+  "generated_at": "2026-12-22 10:26 UTC",
   "branches_read": "1/1",
-  "products": 54,
-  "in_stock": 54,
+  "products": 48,
+  "in_stock": 48,
   "out_of_stock": 0,
   "excluded": [
     "7UP (keyword: 7UP)",
@@ -20,8 +20,45 @@
   "warnings": [],
   "changes": {
     "added": [],
-    "removed": [],
-    "price_changed": [],
-    "renamed": []
+    "removed": [
+      "Beef Shawarma Bowl",
+      "Beef Stroganoff",
+      "Chicken Shawarma Bowl",
+      "Halloumi Beetroot Salad",
+      "Special Meal Deal",
+      "The Falafel bowl"
+    ],
+    "price_changed": [
+      "Bazella & Meat: 52.00 AED -> 54.00 AED",
+      "Beef Lasagna: 54.00 AED -> 52.00 AED",
+      "Comfort Combo: 55.00 AED -> 59.00 AED",
+      "Date Pudding Cake: 16.00 AED -> 19.00 AED",
+      "Dawood Basha: 52.00 AED -> 55.00 AED",
+      "Hindbeh: 21.00 AED -> 23.00 AED",
+      "Kafta & Batata: 52.00 AED -> 55.00 AED",
+      "Kibbeh Labaniyeh: 49.00 AED -> 51.00 AED",
+      "Kibbeh: 24.00 AED -> 25.00 AED",
+      "Koussa Mehshi: 59.00 AED -> 63.00 AED",
+      "Koussa bil Laban: 57.00 AED -> 59.00 AED",
+      "Lebanese Burger Combo: 45.00 AED -> 29.00 AED",
+      "Lentil Soup: 19.00 AED -> 20.00 AED",
+      "Moghrabieh: 49.00 AED -> 52.00 AED",
+      "Mouloukhiye: 52.00 AED -> 54.00 AED",
+      "Musakhan Rolls: 27.00 AED -> 29.00 AED",
+      "Okra with meat: 49.00 AED -> 51.00 AED",
+      "Oriental Rice Chicken: 52.00 AED -> 54.00 AED",
+      "Pistachio Choco Kunafa: 25.00 AED -> 29.00 AED",
+      "Shish Barak & Kibbeh bil Laban: 52.00 AED -> 54.00 AED",
+      "Shish Barak: 49.00 AED -> 51.00 AED",
+      "Vine leaves (Warak Enab): 26.00 AED -> 29.00 AED",
+      "Warak Enab & Koussa: 66.00 AED -> 64.00 AED",
+      "Yogurt Cup: 7.00 AED -> 9.00 AED"
+    ],
+    "renamed": [
+      "Chicken Escalope Burger -> Chicken Escalope Burger Combo",
+      "Lebanese burger -> Lebanese Burger Combo",
+      "Lunch Deal -> Comfort Combo",
+      "Meal for four -> Family Meal Deal"
+    ]
   }
 }

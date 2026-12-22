@@ -3,7 +3,7 @@
     "en"
   ],
   "brand": "Alien Burger",
-  "generated_at": "2026-12-01 04:14 UTC",
+  "generated_at": "2026-12-22 10:26 UTC",
   "branches_read": "1/1",
   "products": 47,
   "in_stock": 47,
@@ -26,15 +26,56 @@
     "Sweet BBQ",
     "Truffle Mayo"
   ],
-  "warnings": [
-    "Duplicate dish skipped: 'SS Duo Box' in Sharing Boxes (already listed under Scratsh & Win! With Every Order)",
-    "Duplicate dish skipped: 'Solo Slider Box' in New Drops (already listed under Scratsh & Win! With Every Order)",
-    "Duplicate dish skipped: 'Solo Tender Box' in New Drops (already listed under Scratsh & Win! With Every Order)"
-  ],
+  "warnings": [],
   "changes": {
-    "added": [],
-    "removed": [],
-    "price_changed": [],
-    "renamed": []
+    "added": [
+      "SS duo box",
+      "Solo slider box",
+      "Solo tender box"
+    ],
+    "removed": [
+      "SS Duo Box",
+      "Solo Slider Box",
+      "Solo Tender Box"
+    ],
+    "price_changed": [
+      "BBQ Burger combo: 59.00 AED -> 64.00 AED",
+      "Boom Fries: 29.00 AED -> 30.00 AED",
+      "Buffalo Chicken Burger: 38.00 AED -> 39.00 AED",
+      "Buffalo chicken combo: 52.00 AED -> 60.00 AED",
+      "Chicken Tenders: 25.00 AED -> 28.00 AED",
+      "Chicken Wrap: 18.00 AED -> 20.00 AED",
+      "Chocolate Milkshake: 26.00 AED -> 28.00 AED",
+      "Classic Cheeseburger: 34.00 AED -> 36.00 AED",
+      "Classic Vanilla: 26.00 AED -> 28.00 AED",
+      "Corn Ribs: 22.00 AED -> 24.00 AED",
+      "Crispy Chicken Burger combo: 49.00 AED -> 56.00 AED",
+      "Crispy Chicken Burger: 34.00 AED -> 36.00 AED",
+      "Dirty Fries: 37.00 AED -> 39.00 AED",
+      "Grilled Chicken Burger Combo: 53.00 AED -> 60.00 AED",
+      "Grilled Chicken Burger: 38.00 AED -> 40.00 AED",
+      "Juicy Lucy Burger: 48.00 AED -> 50.00 AED",
+      "Kids Meal Cheeseburger: 38.00 AED -> 39.00 AED",
+      "Kids Meal Chicken Burger: 38.00 AED -> 39.00 AED",
+      "Kids Meal Tenders: 38.00 AED -> 39.00 AED",
+      "OG Smash: 34.00 AED -> 36.00 AED",
+      "Stellar sides box: 72.00 AED -> 75.00 AED",
+      "Strawberry milkshake: 26.00 AED -> 28.00 AED",
+      "Supernova slider box: 219.00 AED -> 229.00 AED",
+      "The Alien Burger combo: 76.00 AED -> 79.00 AED",
+      "The Classic Cheese Burger combo: 52.00 AED -> 56.00 AED",
+      "The Juicy lucy Burger Combo: 66.00 AED -> 70.00 AED",
+      "The Perfect Peanut: 26.00 AED -> 28.00 AED",
+      "The Ufo Burger: 38.00 AED -> 40.00 AED",
+      "Truff Burger combo: 59.00 AED -> 68.00 AED",
+      "Truff Burger: 42.00 AED -> 48.00 AED",
+      "Truffle fries: 28.00 AED -> 30.00 AED",
+      "UFO Burger combo: 58.00 AED -> 60.00 AED",
+      "Vegan Burger: 49.00 AED -> 50.00 AED"
+    ],
+    "renamed": [
+      "Stellar Sides Box -> Stellar sides box",
+      "Supernova Slider Box -> Supernova slider box"
+    ]
   }
 }

@@ -1,5 +1,42 @@
 # Feed change log
 
+## 2026-12-22 10:25 UTC - 150 products
+- Added: Beetroot Salmon Snow Roll Maki
+- Added: Festive Box - 16 Pcs
+- Added: Festive Box - 46 Pcs
+- Added: Festive Surimi Roll
+- Added: French Touch Foie Gras Roll
+- Added: Winter Salmon Gravlax Sushi (2pcs)
+- Removed: Beef Bao
+- Removed: Beef Yakitori
+- Removed: Black Cod Gyoza - 5 Pieces
+- Removed: Chicken Bao
+- Removed: Chicken Katsu - Handrolls
+- Removed: Chicken Yakitori
+- Removed: Creamy Tom Yum Shrimp Soup
+- Removed: Crispy Spicy Salmon - Roll
+- Removed: Gyu Roll
+- Removed: Handroll Box - 3 Pieces
+- Removed: Happy Sushi Box - 18 Pieces
+- Removed: Happy Sushi Box - 42 Pieces
+- Removed: Salmon - Handrolls
+- Removed: Shoyu Beef Ramen
+- Removed: Shoyu Chicken Ramen
+- Removed: Shrimp Tempura - Handrolls
+- Removed: Spicy Tuna - Handrolls
+- Removed: Veggie - Handrolls
+- Price changed: Chicken Teriyaki: 66.00 AED -> 69.00 AED
+- Price changed: Crispy Salted Calamari: 54.00 AED -> 58.00 AED
+- Price changed: Fried Shrimp Tempura: 61.00 AED -> 62.00 AED
+- Price changed: Handroll Box - 3 Pieces: 59.00 AED -> 64.00 AED
+- Price changed: Kani Crab - Maki: 32.00 AED -> 34.00 AED
+- Price changed: Salmon Teriyaki: 88.00 AED -> 90.00 AED
+- Price changed: Seabream Ceviche: 57.00 AED -> 61.00 AED
+- Price changed: Shoyu Beef Ramen: 69.00 AED -> 81.00 AED
+- Price changed: Shoyu Chicken Ramen: 54.00 AED -> 58.00 AED
+- Price changed: Shrimp Tempura: 48.00 AED -> 52.00 AED
+- Price changed: Wagyu Beef Sando: 129.00 AED -> 139.00 AED
+
 ## 2026-12-01 04:13 UTC - 162 products
 - No menu changes.
 

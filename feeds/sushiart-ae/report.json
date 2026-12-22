@@ -3,11 +3,11 @@
     "en"
   ],
   "brand": "Sushi Art",
-  "generated_at": "2026-12-01 04:13 UTC",
+  "generated_at": "2026-12-22 10:25 UTC",
   "branches_read": "10/11",
-  "products": 162,
-  "in_stock": 157,
-  "out_of_stock": 5,
+  "products": 150,
+  "in_stock": 150,
+  "out_of_stock": 0,
   "excluded": [
     "Diet Pepsi (keyword: Pepsi)",
     "Diet Seven Up (keyword: Seven Up)",
@@ -22,9 +22,47 @@
     "Branch skipped (disabled online): Sushi Art - JVC"
   ],
   "changes": {
-    "added": [],
-    "removed": [],
-    "price_changed": [],
+    "added": [
+      "Beetroot Salmon Snow Roll Maki",
+      "Festive Box - 16 Pcs",
+      "Festive Box - 46 Pcs",
+      "Festive Surimi Roll",
+      "French Touch Foie Gras Roll",
+      "Winter Salmon Gravlax Sushi (2pcs)"
+    ],
+    "removed": [
+      "Beef Bao",
+      "Beef Yakitori",
+      "Black Cod Gyoza - 5 Pieces",
+      "Chicken Bao",
+      "Chicken Katsu - Handrolls",
+      "Chicken Yakitori",
+      "Creamy Tom Yum Shrimp Soup",
+      "Crispy Spicy Salmon - Roll",
+      "Gyu Roll",
+      "Handroll Box - 3 Pieces",
+      "Happy Sushi Box - 18 Pieces",
+      "Happy Sushi Box - 42 Pieces",
+      "Salmon - Handrolls",
+      "Shoyu Beef Ramen",
+      "Shoyu Chicken Ramen",
+      "Shrimp Tempura - Handrolls",
+      "Spicy Tuna - Handrolls",
+      "Veggie - Handrolls"
+    ],
+    "price_changed": [
+      "Chicken Teriyaki: 66.00 AED -> 69.00 AED",
+      "Crispy Salted Calamari: 54.00 AED -> 58.00 AED",
+      "Fried Shrimp Tempura: 61.00 AED -> 62.00 AED",
+      "Handroll Box - 3 Pieces: 59.00 AED -> 64.00 AED",
+      "Kani Crab - Maki: 32.00 AED -> 34.00 AED",
+      "Salmon Teriyaki: 88.00 AED -> 90.00 AED",
+      "Seabream Ceviche: 57.00 AED -> 61.00 AED",
+      "Shoyu Beef Ramen: 69.00 AED -> 81.00 AED",
+      "Shoyu Chicken Ramen: 54.00 AED -> 58.00 AED",
+      "Shrimp Tempura: 48.00 AED -> 52.00 AED",
+      "Wagyu Beef Sando: 129.00 AED -> 139.00 AED"
+    ],
     "renamed": []
   }
 }
