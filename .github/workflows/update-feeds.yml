@@ -2,8 +2,10 @@ name: Update product feeds
 
 on:
   schedule:
-    # 1st of every month at 06:17 Dubai time (02:17 UTC)
-    - cron: "17 2 1 * *"
+    # Weekly: every Monday at 06:17 Dubai time (02:17 UTC).
+    # The feeds are only re-saved when the menu actually changed.
+    - cron: "17 2 * * 1"
+  # "Run workflow" button for an immediate refresh
   workflow_dispatch:
     inputs:
       brand:
@@ -14,14 +16,18 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-feeds
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -40,8 +46,9 @@ jobs:
           git config user.email "feed-bot@users.noreply.github.com"
           git add feeds
           if git diff --cached --quiet; then
-            echo "No changes to commit."
+            echo "No menu changes - nothing to save."
           else
-            git commit -m "Feed update $(date -u +'%Y-%m-%d')"
+            git commit -m "Feed update $(date -u +'%Y-%m-%d %H:%M')"
+            git pull --rebase --quiet
             git push
           fi
