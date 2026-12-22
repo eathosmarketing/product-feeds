@@ -526,7 +526,7 @@ def diff(prev, rows):
     return {"added": added, "removed": removed, "price_changed": price, "renamed": renamed}
 
 
-def write_changelog(out_dir, stamp, changes, total):
+def write_changelog(out_dir, stamp, changes, total, details_changed=False):
     path = os.path.join(out_dir, "CHANGELOG.md")
     lines = [f"## {stamp} - {total} products"]
     if changes.get("first_run"):
@@ -539,7 +539,8 @@ def write_changelog(out_dir, stamp, changes, total):
                 lines.append(f"- {label}: {x}")
                 empty = False
         if empty:
-            lines.append("- No menu changes.")
+            lines.append("- Stock, descriptions or photos updated." if details_changed
+                         else "- No menu changes (periodic save).")
     old = ""
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
@@ -572,12 +573,9 @@ def run_brand(brand, cfg, make_client, out_root, log):
 
     changes = diff(prev, rows)
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    with open(os.path.join(out_dir, "google.xml"), "w", encoding="utf-8") as f:
-        f.write(render_google_xml(brand, rows))
-    with open(os.path.join(out_dir, "meta.csv"), "w", encoding="utf-8", newline="") as f:
-        f.write(render_meta_csv(rows))
 
-    # Extra languages (e.g. Arabic for KSA): same products and ids, translated text.
+    # Render every feed file first; only write when something actually changed.
+    outputs = {"google.xml": render_google_xml(brand, rows), "meta.csv": render_meta_csv(rows)}
     languages_written = ["en"]
     for lang in brand.get("extra_languages", []):
         try:
@@ -586,17 +584,29 @@ def run_brand(brand, cfg, make_client, out_root, log):
             missing = sum(1 for r in lrows if r["id"] not in texts)
             if missing:
                 warnings.append(f"{lang}: {missing} products had no translation (English used)")
-            with open(os.path.join(out_dir, f"google_{lang}.xml"), "w", encoding="utf-8") as f:
-                f.write(render_google_xml(brand, lrows))
-            with open(os.path.join(out_dir, f"meta_{lang}.csv"), "w", encoding="utf-8",
-                      newline="") as f:
-                f.write(render_meta_language_csv(
-                    lrows, brand.get(f"meta_override_{lang}", f"{lang}_AR" if lang == "ar" else f"{lang}_XX")))
+            outputs[f"google_{lang}.xml"] = render_google_xml(brand, lrows)
+            outputs[f"meta_{lang}.csv"] = render_meta_language_csv(
+                lrows, brand.get(f"meta_override_{lang}", f"{lang}_AR" if lang == "ar" else f"{lang}_XX"))
             languages_written.append(lang)
-            log(f"  wrote {lang} feeds ({len(lrows)} products)")
-        except Exception as e:  # a failed translation keeps last month's files
+        except Exception as e:  # a failed translation keeps the previous files
             warnings.append(f"{lang} feeds not updated: {e}")
             log(f"  ! {lang} feeds not updated: {e}")
+
+    def same(name, content):
+        path = os.path.join(out_dir, name)
+        if not os.path.exists(path):
+            return False
+        with open(path, encoding="utf-8", newline="") as f:
+            return f.read() == content
+
+    unchanged = prev is not None and all(same(n, c) for n, c in outputs.items())
+    if unchanged and not _report_is_stale(out_dir, cfg.get("keepalive_days", 25)):
+        log(f"  no changes ({len(rows)} products) - feed files left as they are")
+        return {"brand": brand["brand"], "products": len(rows), "unchanged": True}
+
+    for name, content in outputs.items():
+        with open(os.path.join(out_dir, name), "w", encoding="utf-8", newline="") as f:
+            f.write(content)
 
     report = {
         "languages": languages_written,
@@ -608,10 +618,23 @@ def run_brand(brand, cfg, make_client, out_root, log):
     }
     with open(os.path.join(out_dir, "report.json"), "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2, ensure_ascii=False)
-    write_changelog(out_dir, stamp, changes, len(rows))
+    write_changelog(out_dir, stamp, changes, len(rows), details_changed=not unchanged)
     log(f"  wrote {len(rows)} products ({report['out_of_stock']} out of stock, "
         f"{len(excluded)} excluded) -> {out_dir}")
     return report
+
+
+def _report_is_stale(out_dir, days):
+    """True when the last saved report is older than `days`: a periodic save keeps the
+    GitHub schedule alive (GitHub pauses schedules after 60 days with no commits)."""
+    path = os.path.join(out_dir, "report.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            at = json.load(f)["generated_at"]
+        then = datetime.strptime(at, "%Y-%m-%d %H:%M UTC").replace(tzinfo=timezone.utc)
+        return (datetime.now(timezone.utc) - then).days >= days
+    except Exception:
+        return True
 
 
 def main():

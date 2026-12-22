@@ -5,6 +5,7 @@
     "meta": "utm_source=meta&utm_medium=paid_social&utm_campaign=catalog_feed"
   },
   "min_product_ratio": 0.6,
+  "keepalive_days": 25,
   "_exclude_help": "Products whose NAME contains any of these words/phrases (whole words, any case) are left out of every brand's feed. Add exclude_name_keywords inside a brand for brand-only rules.",
   "exclude_name_keywords": [
     "pepsi", "coke", "coca-cola", "coca cola", "cola", "7up", "7 up", "seven up",
@@ -27,7 +28,8 @@
       "tagline": "Order online from Sushi Art for delivery or pickup across Dubai and Abu Dhabi.",
       "exclude_categories": [],
       "new_categories": ["New On The Menu"],
-      "beverage_categories": ["Drinks"]
+      "beverage_categories": ["Drinks"],
+      "vegetarian_label": false
     },
     {
       "key": "sushiart-ksa",
@@ -45,7 +47,8 @@
       "meta_override_ar": "ar_AR",
       "exclude_categories": [],
       "new_categories": [],
-      "beverage_categories": ["Water & Soft Drinks"]
+      "beverage_categories": ["Water & Soft Drinks"],
+      "vegetarian_label": false
     },
     {
       "key": "tortilla-ae",
